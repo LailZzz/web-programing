@@ -1,0 +1,68 @@
+@base = http://localhost:3000
+@id = 6
+
+### Отримати список
+GET {{base}}/api/sensors
+
+### Отримати датчик
+GET {{base}}/api/sensors/1
+
+### Створити (запам'ятати id з відповіді, змінити @id за потреби)
+POST {{base}}/api/sensors
+Content-Type: application/json
+
+{
+  "name": "Сенсор Парк",
+  "district": "Галицький",
+  "noiseLevel": 54,
+  "status": "active"
+}
+
+### Перевірити створення
+GET {{base}}/api/sensors/{{id}}
+
+### Оновити
+PUT {{base}}/api/sensors/{{id}}
+Content-Type: application/json
+
+{
+  "name": "Сенсор Парк Оновлений",
+  "district": "Личаківський",
+  "noiseLevel": 63,
+  "status": "inactive"
+}
+
+### Видалити
+DELETE {{base}}/api/sensors/{{id}}
+
+### Перевірити видалення (404)
+GET {{base}}/api/sensors/{{id}}
+
+### Помилкові дані (400)
+POST {{base}}/api/sensors
+Content-Type: application/json
+
+{
+  "name": "",
+  "district": "Галицький",
+  "noiseLevel": 150,
+  "status": "active"
+}
+
+### Некоректний ID (400)
+GET {{base}}/api/sensors/abc
+
+### Невідомий ID (404)
+GET {{base}}/api/sensors/999
+
+### Фільтрація за станом
+GET {{base}}/api/sensors?status=active
+
+### Фільтрація за районом
+GET {{base}}/api/sensors?district=Галицький
+
+### Обидва фільтри
+GET {{base}}/api/sensors?status=active&district=Галицький
+
+### Статистика
+GET {{base}}/api/sensors/stats
