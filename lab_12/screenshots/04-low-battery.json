@@ -1,0 +1,37 @@
+[
+  {
+    "_id": "6fa737a26242a87d83328ed7",
+    "batteryLevel": 12,
+    "location": "Львів",
+    "name": "Sensor-001",
+    "isCritical": true
+  },
+  {
+    "_id": "ecd6e681d351a275fc087e1b",
+    "batteryLevel": 13,
+    "location": "Київ",
+    "name": "Sensor-007",
+    "isCritical": true
+  },
+  {
+    "_id": "d190acb23def624615418901",
+    "batteryLevel": 14,
+    "location": "Одеса",
+    "name": "Sensor-013",
+    "isCritical": true
+  },
+  {
+    "_id": "cc23159cc5619932e69176b4",
+    "batteryLevel": 15,
+    "location": "Дніпро",
+    "name": "Sensor-019",
+    "isCritical": true
+  },
+  {
+    "_id": "2c4bcb67bd67371b40ad267b",
+    "batteryLevel": 16,
+    "location": "Тернопіль",
+    "name": "Sensor-025",
+    "isCritical": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "total": 30,
+  "active": 15,
+  "inactive": 10,
+  "lowBattery": 5,
+  "avgBattery": 56.5,
+  "avgNoise": 62,
+  "maxNoise": 94
+}

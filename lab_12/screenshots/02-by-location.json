@@ -1,0 +1,42 @@
+[
+  {
+    "total": 6,
+    "avgBattery": 57.5,
+    "avgNoise": 63,
+    "minNoise": 33,
+    "maxNoise": 93,
+    "location": "Дніпро"
+  },
+  {
+    "total": 6,
+    "avgBattery": 55.5,
+    "avgNoise": 61,
+    "minNoise": 31,
+    "maxNoise": 91,
+    "location": "Київ"
+  },
+  {
+    "total": 6,
+    "avgBattery": 54.5,
+    "avgNoise": 60,
+    "minNoise": 30,
+    "maxNoise": 90,
+    "location": "Львів"
+  },
+  {
+    "total": 6,
+    "avgBattery": 56.5,
+    "avgNoise": 62,
+    "minNoise": 32,
+    "maxNoise": 92,
+    "location": "Одеса"
+  },
+  {
+    "total": 6,
+    "avgBattery": 58.5,
+    "avgNoise": 64,
+    "minNoise": 34,
+    "maxNoise": 94,
+    "location": "Тернопіль"
+  }
+]

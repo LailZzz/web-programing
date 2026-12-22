@@ -1,0 +1,14 @@
+[
+  {
+    "total": 15,
+    "status": "active"
+  },
+  {
+    "total": 10,
+    "status": "inactive"
+  },
+  {
+    "total": 5,
+    "status": "maintenance"
+  }
+]

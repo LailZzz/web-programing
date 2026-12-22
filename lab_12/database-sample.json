@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "6fa737a26242a87d83328ed7",
+    "batteryLevel": 12,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "district": "Центральний",
+    "isOnline": true,
+    "location": "Львів",
+    "name": "Sensor-001",
+    "noiseLevel": 30,
+    "status": "active",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "_id": "69e8db165ed2c6f707447150",
+    "batteryLevel": 25,
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "district": "Північний",
+    "isOnline": false,
+    "location": "Львів",
+    "name": "Sensor-002",
+    "noiseLevel": 42,
+    "status": "inactive",
+    "updatedAt": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "_id": "30175887a8a62ac0072ed22c",
+    "batteryLevel": 45,
+    "createdAt": "2026-12-03T10:00:00.000Z",
+    "district": "Західний",
+    "isOnline": false,
+    "location": "Львів",
+    "name": "Sensor-003",
+    "noiseLevel": 54,
+    "status": "maintenance",
+    "updatedAt": "2026-12-03T10:00:00.000Z"
+  }
+]

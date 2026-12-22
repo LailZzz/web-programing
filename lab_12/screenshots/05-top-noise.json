@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "6717d32c421d30fee0277a6a",
+    "location": "Тернопіль",
+    "name": "Sensor-030",
+    "noiseLevel": 94
+  },
+  {
+    "_id": "101af45fcecaacd3c4325db9",
+    "location": "Дніпро",
+    "name": "Sensor-024",
+    "noiseLevel": 93
+  },
+  {
+    "_id": "98b0e307f10334f0cc949cb4",
+    "location": "Одеса",
+    "name": "Sensor-018",
+    "noiseLevel": 92
+  },
+  {
+    "_id": "875aa594aab3e1ef7ce27e10",
+    "location": "Київ",
+    "name": "Sensor-012",
+    "noiseLevel": 91
+  },
+  {
+    "_id": "3b9fa951f9d0a7285f7fb7a1",
+    "location": "Львів",
+    "name": "Sensor-006",
+    "noiseLevel": 90
+  }
+]

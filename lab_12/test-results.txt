@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> acoustic-watch-server@1.1.0 test
+> node --test
+
+Seed inserted 30 demo sensors
+Seed skipped: sensors collection already contains records
+▶ HTTP + MongoDB integration (isolated local test database)
+  ✔ seed and health (156.506357ms)
+  ✔ filters, pagination, sorting, text and bounds (46.838635ms)
+  ✔ summary, groups, low battery and top noise (22.248639ms)
+  ✔ create, read, update, validation and delete (59.02679ms)
+✔ HTTP + MongoDB integration (isolated local test database) (360.581596ms)
+✔ combines filters, sorts and paginates (2.023294ms)
+✔ escapes regex metacharacters (0.219048ms)
+✔ rejects invalid values, operators and repeated params (0.741944ms)
+✔ by-status groups then projects and sorts (2.902163ms)
+✔ aggregate search matches, sorts and facets with correct metadata (1.960937ms)
+✔ aggregate search handles empty results (0.319065ms)
+✔ summary handles empty collection (0.319095ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1025.254752
