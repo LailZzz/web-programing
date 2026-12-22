@@ -1,0 +1,1 @@
+PASS: live Angular with local MongoDB: dashboard, page navigation, filtering/sorting, empty state, validation, create, edit, cancel/confirm delete, simulated network outage and recovery; actual HTTP responses recorded.

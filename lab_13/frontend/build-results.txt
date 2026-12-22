@@ -1,0 +1,17 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> acoustic-watch-frontend@1.0.0 build
+> ng build --configuration production
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size | Estimated transfer size
+main-WYF6SRDA.js    | main          | 305.05 kB |                79.45 kB
+styles-2KLBFY7I.css | styles        | 163 bytes |               163 bytes
+
+                    | Initial total | 305.21 kB |                79.62 kB
+
+Application bundle generation complete. [3.711 seconds] - 2026-12-22T17:17:09.830Z
+
+Output location: /workspace/scratch/a5d0c49f9603/web-labs/lab_13/frontend/dist/acoustic-watch
+

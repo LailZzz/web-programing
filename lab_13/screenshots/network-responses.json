@@ -1,0 +1,92 @@
+[
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/statistics/summary",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=2&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?search=%D0%9B%D1%8C%D0%B2%D1%96%D0%B2&status=active&sort=batteryLevel&order=asc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?search=%D0%BD%D0%B5%D0%BC%D0%B0%D1%94%D1%82%D0%B0%D0%BA%D0%BE%D0%B3%D0%BE&status=active&sort=batteryLevel&order=asc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "POST",
+    "url": "http://localhost:3000/api/sensors",
+    "status": 201
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/statistics/summary",
+    "status": 200
+  },
+  {
+    "method": "PATCH",
+    "url": "http://localhost:3000/api/sensors/6b2ab17895e0ae44385dd95d",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/statistics/summary",
+    "status": 200
+  },
+  {
+    "method": "DELETE",
+    "url": "http://localhost:3000/api/sensors/6b2ab17895e0ae44385dd95d",
+    "status": 204
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/statistics/summary",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/api/sensors/statistics/summary",
+    "status": 200
+  }
+]
