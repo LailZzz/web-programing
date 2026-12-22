@@ -1,0 +1,19 @@
+
+> acoustic-watch-server@1.0.0 test
+> node --test
+
+✔ GET / → 200 (58.944616ms)
+✔ GET /api/sensors → 200 (6.478283ms)
+✔ GET /api/sensors/1 → 200 (4.066655ms)
+✔ GET /api/sensors/999 → 404 (3.853939ms)
+✔ GET /api/sensors/active → 200 (4.253984ms)
+✔ GET /api/sensors/stats → 200 (5.124357ms)
+✔ GET /missing → 404 (6.711835ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 609.240749

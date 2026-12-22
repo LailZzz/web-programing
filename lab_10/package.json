@@ -1,0 +1,16 @@
+{
+  "name": "acoustic-watch-server",
+  "version": "1.0.0",
+  "description": "Лабораторна робота 10 — Муханов Володимир, КН-42",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "private": true
+}

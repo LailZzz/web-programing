@@ -1,0 +1,19 @@
+@base = http://localhost:3000
+
+### Стан API
+GET {{base}}/
+
+### Усі датчики
+GET {{base}}/api/sensors
+
+### Датчик за ідентифікатором
+GET {{base}}/api/sensors/1
+
+### Невідомий ID
+GET {{base}}/api/sensors/999
+
+### Активні датчики
+GET {{base}}/api/sensors/active
+
+### Статистика
+GET {{base}}/api/sensors/stats
